@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thedeadx90.github.io/sitemap.xml
